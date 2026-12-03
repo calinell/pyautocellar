@@ -33,18 +33,37 @@ void count_down() {
     (void)acc;
 }
 
+void sum_odds() {
+    int acc = 0;
+    for (int i = 1; i <= 10; ++i) {
+        if (i % 2 != 0) acc += i;
+    }
+    (void)acc;
+}
+
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
 extern "C" int sable_bridge();
-extern "C" void ivory_haven();
-extern "C" void silver_lantern();
-extern "C" void eager_ripple();
+extern "C" void lucid_signal();
+extern "C" void subtle_signal();
+extern "C" void bright_grove();
 
 int main() {
     least_multiple();
     balanced_sum();
     integer_power();
     count_down();
-    ivory_haven();
-    silver_lantern();
-    eager_ripple();
+    sum_odds();
+    swap_values();
+    lucid_signal();
+    subtle_signal();
+    bright_grove();
     return sable_bridge();
 }
